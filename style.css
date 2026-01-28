@@ -50,3 +50,43 @@ header {
   justify-content: center;
   color: #666;
 }
+.sidebar {
+  width: 70px;
+  background: #0f172a;
+  color: #fff;
+  height: 100vh;
+  padding-top: 1rem;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.sidebar ul li a {
+  color: #cbd5e1;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  font-size: 0.75rem;
+  transition: color 0.2s ease;
+}
+
+.sidebar ul li a:hover {
+  color: #38bdf8;
+}
+
+.icon {
+  font-size: 1.4rem;
+  margin-bottom: 4px;
+}
+
+/* Chart container */
+.chart-container {
+  padding: 1rem;
+}
